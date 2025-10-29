@@ -1,0 +1,9 @@
+{
+  "name": "Eburon AI Landing Page",
+  "description": "A modern, static recreation of the Eburon AI landing page, showcasing advanced AI capabilities with a dark gradient UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
